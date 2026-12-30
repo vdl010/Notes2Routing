@@ -2,7 +2,6 @@
 
 Turns messy work notes into checked routings (work plans) for SAP PP. The example factory makes copper tubes. All data is made up.
 
-I added the copper tube example explicitly for the job posting I am applying to.
 
 ```
 notes (.txt) -> SQLite -> checks -> routing -> SAP PP
