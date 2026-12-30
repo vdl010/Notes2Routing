@@ -1,0 +1,4 @@
+id,name,required_steps
+TUBE-15-SOFT,"Copper tube 15 mm, soft, 3 m",PRESS DRAW FURNACE SAW
+TUBE-22-HARD,"Copper tube 22 mm, hard, 3 m",PRESS DRAW SAW
+TUBE-28-SOFT,"Copper tube 28 mm, soft, 3 m",PRESS DRAW FURNACE SAW

@@ -1,0 +1,5 @@
+id,name,sap_id,aliases
+PRESS,Extrusion press,10000001,press|extrude|extrusion
+DRAW,Drawing bench,10000002,drawbench|draw bench|draw|drawing
+FURNACE,Annealing furnace,10000003,furnace|anneal|annealing
+SAW,Saw,10000004,saw|sawing|cut

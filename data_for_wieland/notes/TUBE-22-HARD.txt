@@ -1,0 +1,4 @@
+22er hart
+EXTRUSION: setup: 45 min ; 0,3 min/pc
+draw bench 2 mins per piece, set-up 25 min
+sawing 36 s / Stk, rüsten 10 min
